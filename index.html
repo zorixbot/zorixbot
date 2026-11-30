@@ -1,0 +1,231 @@
+html = r'''<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090611">
+<title>ZORIX BOT | Official Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090611;--panel:#160e25;--purple:#922cff;--light:#c18aff;--white:#fff;--muted:#aaa0b9}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--white)}
+header{position:sticky;top:0;z-index:10;background:#100a1dcc;backdrop-filter:blur(15px);border-bottom:1px solid #382052;padding:15px 7%;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.logo{font-size:27px;font-weight:900;color:var(--light)}
+nav{display:flex;gap:12px;flex-wrap:wrap}
+nav button{font:inherit;color:#ddd;background:transparent;border:0;font-size:14px;cursor:pointer;padding:7px 10px;border-radius:8px}
+nav button:hover,nav button.active{background:#542080;color:white}
+section{display:none;min-height:85vh;padding:65px 8%}
+section.active{display:block}
+.hero{text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:85vh;background:radial-gradient(ellipse at center,#40116d55,transparent 65%)}
+.tag{color:var(--light);border:1px solid #923bca;padding:7px 20px;border-radius:30px;margin-bottom:20px;font-size:13px}
+h1{font-size:clamp(40px,8vw,75px);font-weight:900}
+.gradient{background:linear-gradient(90deg,#a43cff,#e1b9ff,#8b2cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{color:var(--muted);margin:15px 0 30px;max-width:600px;line-height:2}
+.buttons{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.btn{padding:13px 25px;border-radius:10px;text-decoration:none;font-weight:800;display:inline-block;transition:.3s;cursor:pointer;border:1px solid transparent}
+.btn:hover{transform:translateY(-4px);filter:brightness(1.2)}
+.primary{background:linear-gradient(90deg,#7622d9,#a73dff);color:white}
+.secondary{border-color:#8541b9;color:#d7b4ff}
+.title{font-size:35px;margin-bottom:10px}
+.desc{color:var(--muted);margin-bottom:25px;line-height:1.9}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:25px}
+.card{background:linear-gradient(145deg,#1d1230,#100a1a);border:1px solid #38234e;border-radius:15px;padding:22px;transition:.3s}
+.card:hover{border-color:var(--purple);transform:translateY(-4px)}
+.card h3{color:#c18aff;margin-bottom:12px}
+.card p{color:var(--muted);line-height:1.9;font-size:14px}
+.command{direction:ltr;text-align:left;color:#d3a7ff;background:#090611;padding:9px 12px;border-radius:8px;margin:12px 0 6px;font-weight:bold;overflow-wrap:anywhere}
+.profile{max-width:600px;margin:30px auto;text-align:center;padding:35px}
+.avatar{width:105px;height:105px;border-radius:50%;margin:0 auto 15px;display:grid;place-items:center;background:linear-gradient(135deg,#7622d9,#d18bff);font-size:40px;font-weight:900;box-shadow:0 0 35px #922cff66}
+.crown{color:#e6c76c;font-size:12px;margin-right:5px}
+footer{text-align:center;padding:25px;border-top:1px solid #382052;color:var(--muted);font-size:13px}
+@media(max-width:650px){header{padding:12px 5%;align-items:flex-start;flex-direction:column}nav{gap:5px}nav button{font-size:12px;padding:6px 8px}section{padding:50px 6%}.title{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">ZORIX BOT</div>
+ <nav>
+  <button class="active" data-page="home">الرئيسية</button>
+  <button data-page="commands">الأوامر</button>
+  <button data-page="systems">الأنظمة</button>
+  <button data-page="developer">المطور</button>
+ </nav>
+</header>
+
+<section id="home" class="active hero">
+ <div class="tag">OFFICIAL ZORIX WEBSITE</div>
+ <h1>WELCOME TO <span class="gradient">ZORIX BOT</span></h1>
+ <p class="subtitle">أهلاً بيك في الموقع الرسمي لبوت ZORIX 💜<br>اكتشف أوامر البوت وأنظمته وخلي إدارة سيرفرك أسهل.</p>
+ <div class="buttons">
+  <a class="btn primary" href="https://discord.com/oauth2/authorize?client_id=1576563426434744533" target="_blank" rel="noopener">ADD BOT TO SERVER +</a>
+  <a class="btn secondary" href="https://discord.gg/WNXzHu74" target="_blank" rel="noopener">BOT SUPPORT</a>
+ </div>
+</section>
+
+<section id="commands">
+ <h2 class="title">BOT <span class="gradient">COMMANDS</span></h2>
+ <p class="desc">الأوامر الجديدة لبوت ZORIX BOT، مقسمة إلى أقسام لتسهيل الوصول إليها.</p>
+ <div class="grid">
+
+  <article class="card"><h3>👑 إعدادات السيرفر <span class="crown">ADMIN</span></h3>
+   <div class="command">/settings</div><p>الإعدادات العامة للسيرفر.</p>
+   <div class="command">/سيرفر</div><p>تجهيز السيرفر برتب ورومات حسب نوعه.</p>
+   <div class="command">/امان</div><p>منع السبام والشتيمة.</p>
+   <div class="command">/الوان</div><p>تحديد لون اللوجات أو الاقتراحات.</p>
+   <div class="command">/حالة_السيرفر</div><p>معرفة إذا كان السيرفر نشطًا اليوم أو هادئًا.</p>
+   <div class="command">/امر_التفاعل</div><p>معرفة الأعضاء المتفاعلين وغير المتفاعلين.</p>
+   <div class="command">/قول</div><p>إرسال رسالة باسم البوت.</p>
+  </article>
+
+  <article class="card"><h3>👑 الترحيب <span class="crown">ADMIN</span></h3>
+   <div class="command">/ترحيب</div><p>إعدادات الترحيب.</p>
+   <div class="command">/welcome_test</div><p>تجربة رسالة الترحيب عليك.</p>
+   <div class="command">/welcome_off</div><p>إيقاف الترحيب.</p>
+  </article>
+
+  <article class="card"><h3>👑 اللوحات <span class="crown">ADMIN</span></h3>
+   <div class="command">/تكت</div><p>إعدادات التذاكر.</p>
+   <div class="command">/تقديم</div><p>إعدادات التقديمات.</p>
+   <div class="command">/rating_panel</div><p>إرسال لوحة تقييم.</p>
+   <div class="command">/panel_edit</div><p>تعديل لوحة.</p>
+   <div class="command">/panel_delete</div><p>مسح لوحة.</p>
+   <div class="command">/تنظيم_الاداره</div><p>حضور وانصراف الإداريين وزرار الشكاوي.</p>
+   <div class="command">/اقتراحات</div><p>إرسال لوحة اقتراحات.</p>
+   <div class="command">/اثبت_نفسك</div><p>لوحة تسجيل العضو لنفسه.</p>
+  </article>
+
+  <article class="card"><h3>⚖️ الإدارة والعقوبات</h3>
+   <div class="command">/clear</div><p>مسح رسائل — Manage Messages.</p>
+   <div class="command">/kick</div><p>طرد عضو — Kick Members.</p>
+   <div class="command">/ban</div><p>حظر عضو — Ban Members.</p>
+   <div class="command">/timeout</div><p>ميوت مؤقت — Moderate Members.</p>
+   <div class="command">/فصل_اداري</div><p>فصل إداري مع إرسال السبب. <span class="crown">ADMIN</span></p>
+  </article>
+
+  <article class="card"><h3>👑 الحماية <span class="crown">ADMIN</span></h3>
+   <div class="command">/حماية الروابط</div><p>تشغيل أو إيقاف منع الروابط.</p>
+   <div class="command">/حماية منع_كلمة</div><p>إضافة كلمة ممنوعة.</p>
+   <div class="command">/حماية شيل_كلمة</div><p>إزالة كلمة من الممنوعات.</p>
+   <div class="command">/حماية الكلمات</div><p>عرض الكلمات الممنوعة.</p>
+  </article>
+
+  <article class="card"><h3>👑 الرد التلقائي والاختصارات <span class="crown">ADMIN</span></h3>
+   <div class="command">/رد اضافة</div><p>إضافة رد تلقائي.</p>
+   <div class="command">/رد مسح</div><p>مسح رد تلقائي.</p>
+   <div class="command">/رد القائمة</div><p>عرض الردود التلقائية.</p>
+   <div class="command">/اختصار اضافة</div><p>إضافة اختصار أمر.</p>
+   <div class="command">/اختصار مسح</div><p>مسح اختصار.</p>
+   <div class="command">/اختصار القائمة</div><p>عرض الاختصارات.</p>
+  </article>
+
+  <article class="card"><h3>🏆 اللفلات</h3>
+   <p><b>متاح للجميع:</b></p>
+   <div class="command">/rank</div><p>عرض لفلك.</p>
+   <div class="command">/leaderboard</div><p>عرض أعلى 10 أعضاء.</p>
+   <p><b>للأدمن:</b> <span class="crown">ADMIN</span></p>
+   <div class="command">/levelrole</div><p>تحديد رتبة عند لفل معين.</p>
+   <div class="command">/لفل تشغيل</div><p>تشغيل أو إيقاف نظام اللفلات.</p>
+   <div class="command">/لفل روم</div><p>تحديد روم رسائل اللفل.</p>
+   <div class="command">/لفل اعطاء</div><p>زيادة لفلات عضو.</p>
+   <div class="command">/لفل سحب</div><p>تقليل لفلات عضو.</p>
+   <div class="command">/لفل تحديد</div><p>تحديد لفل عضو، و0 للتصفير.</p>
+  </article>
+
+  <article class="card"><h3>🎭 الرتب — Manage Roles</h3>
+   <div class="command">/رتبة اعطاء</div><p>إعطاء رتبة لعضو.</p>
+   <div class="command">/رتبة سحب</div><p>سحب رتبة من عضو.</p>
+   <div class="command">/رتبة انشاء</div><p>إنشاء رتبة.</p>
+   <div class="command">/رتبة مسح</div><p>مسح رتبة.</p>
+   <div class="command">/رتبة لون</div><p>تغيير لون رتبة.</p>
+   <div class="command">/ادارة_الرتب</div><p>إدارة جميع الرتب من أمر واحد.</p>
+  </article>
+
+  <article class="card"><h3>🛠️ الإنشاء — Manage Channels</h3>
+   <div class="command">/انشاء روم_كتابي</div><p>إنشاء روم كتابي.</p>
+   <div class="command">/انشاء روم_صوتي</div><p>إنشاء روم صوتي.</p>
+   <div class="command">/انشاء كاتيجوري</div><p>إنشاء قسم للرومات.</p>
+   <div class="command">/انشاء رتبة</div><p>إنشاء رتبة جديدة.</p>
+  </article>
+
+  <article class="card"><h3>👑 القرآن <span class="crown">ADMIN</span></h3>
+   <div class="command">/quran</div><p>تشغيل القرآن 24 ساعة مع اختيار القارئ والروم.</p>
+   <div class="command">/quran_stop</div><p>إيقاف القرآن وخروج البوت.</p>
+  </article>
+
+  <article class="card"><h3>🎵 الأغاني</h3>
+   <div class="command">/اغنية تشغيل</div><p>تشغيل أغنية بالاسم أو الرابط.</p>
+   <div class="command">/اغنية اضافة</div><p>إضافة أغنية للمكتبة.</p>
+   <div class="command">/اغنية حذف</div><p>مسح أغنية من المكتبة.</p>
+   <div class="command">/اغنية القائمة</div><p>عرض الأغاني المستنية.</p>
+   <div class="command">/اغنية تخطي</div><p>تخطي الأغنية الحالية.</p>
+   <div class="command">/اغنية ايقاف</div><p>إيقاف الأغاني.</p>
+   <div class="command">/اغنية صوت</div><p>تحديد مستوى الصوت من 0 إلى 200.</p>
+   <div class="command">/اغنية جودة</div><p>تحديد جودة الصوت.</p>
+  </article>
+
+  <article class="card"><h3>👑 تسجيل المكالمات <span class="crown">ADMIN</span></h3>
+   <div class="command">/تسجيل تفعيل</div><p>اختيار روم التسجيل وروم إرسال التسجيل.</p>
+   <div class="command">/تسجيل ايقاف</div><p>إيقاف التسجيل.</p>
+  </article>
+
+  <article class="card"><h3>🌟 أوامر عامة للأعضاء</h3>
+   <div class="command">/العاب</div><p>ميني جيمز وألعاب بسيطة.</p>
+   <div class="command">/rate</div><p>تقييم السيرفر.</p>
+   <div class="command">/suggest</div><p>تقديم اقتراح.</p>
+   <div class="command">/ping</div><p>معرفة سرعة البوت.</p>
+  </article>
+
+ </div>
+</section>
+
+<section id="systems">
+ <h2 class="title">ZORIX <span class="gradient">SYSTEMS</span></h2>
+ <p class="desc">أنظمة ZORIX BOT وأهم الوظائف المتاحة في السيرفر.</p>
+ <div class="grid">
+  <article class="card"><h3>👑 إعدادات السيرفر</h3><p>إعدادات عامة، وتجهيز السيرفر برتب ورومات، ومتابعة النشاط والتفاعل.</p></article>
+  <article class="card"><h3>👋 الترحيب</h3><p>إعداد رسالة الترحيب وتجربتها وإيقافها.</p></article>
+  <article class="card"><h3>📝 اللوحات</h3><p>لوحات التذاكر والتقديمات والتقييم والاقتراحات وتنظيم الإدارة.</p></article>
+  <article class="card"><h3>⚖️ الإدارة والعقوبات</h3><p>إدارة الرسائل والأعضاء والعقوبات الإدارية.</p></article>
+  <article class="card"><h3>🛡️ الحماية</h3><p>الحماية من الروابط والكلمات الممنوعة والسبام والشتيمة.</p></article>
+  <article class="card"><h3>💬 الردود والاختصارات</h3><p>إنشاء وإدارة الردود التلقائية واختصارات الأوامر.</p></article>
+  <article class="card"><h3>🏆 اللفلات والرتب</h3><p>نظام مستويات الأعضاء وإدارة الرتب وألوانها.</p></article>
+  <article class="card"><h3>🛠️ الإنشاء</h3><p>إنشاء الرومات الكتابية والصوتية والأقسام والرتب.</p></article>
+  <article class="card"><h3>📖 القرآن والأغاني</h3><p>تشغيل القرآن وإدارة تشغيل الأغاني والمكتبة والصوت.</p></article>
+  <article class="card"><h3>🎙️ تسجيل المكالمات</h3><p>تفعيل التسجيل وتحديد رومات التسجيل والإرسال أو إيقافه.</p></article>
+  <article class="card"><h3>🌟 أدوات الأعضاء</h3><p>الألعاب والتقييم والاقتراحات ومعرفة سرعة البوت.</p></article>
+ </div>
+</section>
+
+<section id="developer">
+ <h2 class="title" style="text-align:center">ABOUT <span class="gradient">DEVELOPER</span></h2>
+ <div class="card profile">
+  <div class="avatar">S</div>
+  <h2>STEVEN</h2>
+  <p style="color:#c18aff;margin:8px">BOT DEVELOPER & PROGRAMMER</p>
+  <p class="desc">أهلاً بيكم، أنا Steven مطور ومبرمج بوتات ديسكورد، وبقدم خدمات تطوير وبرمجة البوتات وتصميم الأنظمة. متاح لتطوير بوتات حسب طلبك.</p>
+  <div class="buttons">
+   <a class="btn primary" href="https://discord.gg/5ArBr2ns" target="_blank" rel="noopener">MY DISCORD</a>
+   <a class="btn secondary" href="https://wa.me/201288065849" target="_blank" rel="noopener">WHATSAPP</a>
+  </div>
+  <div style="margin-top:25px;color:#aaa">PHONE: 01288065849</div>
+ </div>
+</section>
+
+<footer>© 2026 ZORIX BOT — ALL RIGHTS RESERVED<br>DEVELOPED BY STEVEN 💜</footer>
+
+<script>
+const navButtons=document.querySelectorAll('nav button');
+function showPage(page){
+ document.querySelectorAll('section').forEach(section=>section.classList.toggle('active',section.id===page));
+ navButtons.forEach(button=>button.classList.toggle('active',button.dataset.page===page));
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+navButtons.forEach(button=>button.addEventListener('click',()=>showPage(button.dataset.page)));
+</script>
+</body>
+</html>'''
+path = "/mnt/data/ZORIX-BOT-commands-updated.html"
+with open(path, "w", encoding="utf-8") as f:
+    f.write(html)
+print("تم تجهيز ملف الموقع بعد استبدال قائمة الأوامر القديمة بالكامل بالقائمة الجديدة.")
